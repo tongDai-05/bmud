@@ -44,3 +44,4 @@ Content-Type: application/json
 ###
 POST http://localhost:5000/api/2fa/setup
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6InVzZXIiLCJpYXQiOjE3ODExMTExNTcsImV4cCI6MTc4MTExNDc1N30.HFowJ6YSYJsCbTrtIKROf1jSh83G0_1Sajw-oeYSy08
+###
